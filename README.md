@@ -99,3 +99,7 @@ Varallisuuspolun avoimeen koodiin, mutta ei esiintyä sen nimellä — ks. [TAVA
 ## Huomio
 
 Laskelma on suuntaa antava havainnollistus, ei sijoitussuositus.
+
+## Samalta tekijältä
+
+[AI Investor Barometer](https://aiinvestorbarometer.com/?lang=fi), tutkimushanke, joka seuraa päivittäin, miten viisi kielimallia arvioi samoja pörssiyhtiöitä. Ei sijoitusneuvontaa.

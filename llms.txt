@@ -8,7 +8,7 @@
 > selaimessa; ei rekisteröitymistä, ei evästeitä (kävijämäärät anonyymillä
 > Plausible-analytiikalla).
 
-Keskeiset faktat (päivitetty 2026-11-24):
+Keskeiset faktat (päivitetty 2026-12-23):
 
 - Laskenta: kuukausitason korkoa korolle, palkkakehitys, lainat annuiteetteina,
   Monte Carlo -simulaatio (oletus 5 000 polkua) ja onnistumistodennäköisyys.
@@ -96,3 +96,7 @@ Keskeiset faktat (päivitetty 2026-11-24):
 - [Lähdekoodi](https://github.com/olavikurola/varallisuuspolku): avoin GitHubissa
 - [MCP-paketti](https://www.npmjs.com/package/varallisuuspolku-mcp):
   laskentamoottori tekoälyagenttien työkaluna (npm, paikallinen)
+
+## Samalta tekijältä
+
+- [AI Investor Barometer](https://aiinvestorbarometer.com/llms.txt): tutkimushanke, joka seuraa päivittäin, miten viisi kielimallia arvioi samoja pörssiyhtiöitä. Ei sijoitusneuvontaa.

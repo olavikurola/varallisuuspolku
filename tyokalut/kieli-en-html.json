@@ -292,6 +292,8 @@
   "Ruudunlukija": "Screen reader",
   "Saavutettavuus": "Accessibility",
   "Saavutettavuus — Varallisuuspolku": "Accessibility — Varallisuuspolku",
+  "Samalta tekijältä on myös <a href=\"https://aiinvestorbarometer.com/agents?lang=fi\" rel=\"noopener\">AI Investor Barometerin MCP-palvelin</a>: viiden kielimallin päivittäiset malliestimaatit 24 Helsingin ja Yhdysvaltain pörssiyhtiöstä, mallien keskinäinen erimielisyys ja vertailu analyytikoihin. Etäpalvelin, ei API-avainta, vain lukuoperaatioita. Tutkimusdataa, ei sijoitusneuvontaa. Palvelut ovat toisistaan erillisiä.": "The same maker also runs the <a href=\"https://aiinvestorbarometer.com/agents\" rel=\"noopener\">AI Investor Barometer MCP server</a>: daily model estimates from five language models for 24 Helsinki- and US-listed companies, cross-model disagreement and a comparison with analysts. Remote server, no API key, read-only. Research data, not investment advice. The two services are separate.",
+  "Samalta tekijältä: <a href=\"https://aiinvestorbarometer.com/?lang=fi\" rel=\"noopener\">AI Investor Barometer</a>, tutkimushanke, joka seuraa päivittäin, miten viisi kielimallia arvioi samoja pörssiyhtiöitä. Ei sijoitusneuvontaa.": "From the same maker: <a href=\"https://aiinvestorbarometer.com/\" rel=\"noopener\">AI Investor Barometer</a>, a research project that tracks daily how five language models value the same listed companies. Not investment advice.",
   "Sijoitettu pääoma": "Invested capital",
   "Sijoitukset": "Investments",
   "Sijoitukset ja säästöt nyt": "Investments and savings now",
